@@ -18,9 +18,7 @@ window.onload = function () {
     for (let a = 0; a < adj.length; a++) {
 
       for (let n = 0; n < noun.length; n++) {
-
         let domainName = pronoun[p] + adj[a] + noun[n] + '.com';
-
         console.log(domainName);
 
       }
@@ -30,4 +28,4 @@ window.onload = function () {
   }
 
 
-};
+}
